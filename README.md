@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hey folks, I'm NotoriousPetrel13 🌿
 
-<!--
-**NotoriousPetrel13/NotoriousPetrel13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbyist developer · JavaScript
 
-Here are some ideas to get you started:
+I'm a hobbyist developer. Here for the commits. Writing from Serbia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## When I'm not coding
+
+- Big on martial arts
+- Always up for a good book recommendation
+
+## About me
+
+- 🔭 Currently building a parser for an obscure format
+- 🎯 Interested in performance and Linux
+- 🌱 Learning Spanish and French
+
+## Things I'm into
+
+- performance
+- Linux
+- debugging
+
+## Tech I use
+
+- `TypeScript`
+- `TypeScript & Next.js`
+- `SQL & PostgreSQL`
+- `Perl`
+- `Swift`
+
+_That's all for now — have a great day._
